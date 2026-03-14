@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StepStyle - Walk with Style</title>
+<style>
+body{font-family:Arial, Helvetica, sans-serif;margin:0;background:#fff;color:#222}
+header{background:#000;color:#fff;padding:15px 40px;display:flex;justify-content:space-between;align-items:center}
+header h1{color:orange;margin:0}
+nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:bold}
+.hero{height:60vh;background:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:center;color:white;text-align:center}
+.hero h2{font-size:48px;margin-bottom:10px}
+.hero button{padding:12px 25px;background:orange;border:none;font-size:18px;cursor:pointer}
+.section{padding:50px 10%}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+.card{border:1px solid #ddd;border-radius:10px;overflow:hidden;transition:0.3s}
+.card:hover{transform:translateY(-8px);box-shadow:0 8px 20px rgba(0,0,0,0.15)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card h3{margin:10px}
+.price{margin:10px;color:orange;font-weight:bold}
+.card button{margin:10px;padding:10px;background:black;color:white;border:none;cursor:pointer;width:90%}
+.categories{display:flex;gap:15px;flex-wrap:wrap}
+.category{padding:10px 20px;background:#eee;border-radius:20px}
+.review{background:#f4f4f4;padding:20px;border-radius:10px;margin-bottom:15px}
+form input,form textarea{width:100%;padding:10px;margin:10px 0;border:1px solid #ccc}
+form button{background:orange;border:none;padding:10px 20px}
+footer{background:#000;color:#fff;text-align:center;padding:20px;margin-top:40px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>StepStyle</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Walk with Style and Comfort</h2>
+<button onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop Now</button>
+</section>
+
+<section class="section" id="shop">
+<h2>Featured Shoes</h2>
+<div class="categories">
+<div class="category">Sports</div>
+<div class="category">Casual</div>
+<div class="category">Formal</div>
+<div class="category">Sneakers</div>
+<div class="category">Sandals</div>
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+<h3>Sport Runner</h3>
+<p class="price">?2,999</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77">
+<h3>Urban Sneakers</h3>
+<p class="price">?3,499</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a">
+<h3>Classic Formal</h3>
+<p class="price">?4,199</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1543508282-6319a3e2621f">
+<h3>Comfort Sandals</h3>
+<p class="price">?1,899</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="reviews">
+<h2>Customer Reviews</h2>
+<div class="review">?????????? Very comfortable shoes! – Rahul</div>
+<div class="review">???????? Great quality and fast delivery. – Priya</div>
+</section>
+
+<section class="section" id="about">
+<h2>About StepStyle</h2>
+<p>StepStyle was created to combine fashion and comfort. Our mission is to provide stylish shoes that make every step confident and comfortable.</p>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 StepStyle. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
